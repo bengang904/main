@@ -125,6 +125,12 @@
         "link": "https://chiptone.2024-10-24.zip",
         "thumbnail": "images/ChipTone.webp"
     },
+       {
+        "title": "ImHex",
+        "type": "十六进制编辑器",
+        "link": "https://imhex.2024-10-24.zip",
+        "thumbnail": "images/ImHex.webp"
+    },
       {
         "title": "WebRTC",
         "type": "点对点",
