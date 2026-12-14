@@ -60,6 +60,12 @@
         "thumbnail": "images/pixelorama.webp"
     },
       {
+        "title": "在线运行 Inkscape",
+        "type": "图像编辑",
+        "link": "https://inkscape.2024-10-24.zip",
+        "thumbnail": "images/inkscape.webp"
+    },
+      {
         "title": "Compressor",
         "type": "图像压缩",
         "link": "https://compressorio.2024-10-24.zip",
