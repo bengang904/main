@@ -101,6 +101,12 @@
         "link": "https://office.2024-10-24.zip",
         "thumbnail": "images/office.webp"
     },
+     {
+        "title": "CAD",
+        "type": "CAD",
+        "link": "https://cad.2024-10-24.zip",
+        "thumbnail": "images/cad.webp"
+    },
       {
         "title": "OpenSCAD",
         "type": "CAD",
