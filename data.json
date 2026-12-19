@@ -167,6 +167,12 @@
         "link": "https://text.2024-10-24.zip",
         "thumbnail": "images/text.webp"
     },
+      {
+        "title": "开源地图",
+        "type": " 地图",
+        "link": "https://map.2024-10-24.zip",
+        "thumbnail": "images/map.webp"
+    },
      {
         "title": "Linux WASM",
         "type": "网页虚拟机",
