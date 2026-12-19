@@ -193,10 +193,10 @@
         "thumbnail": "images/oc.webp"
     },
      {
-        "title": "Chrome WebStore",
-        "type": "扩展程序",
-        "link": "https://webstore.2024-10-24.zip",
-        "thumbnail": "images/webstore.webp"
+        "title": "Browser Extension",
+        "type": "浏览器扩展",
+        "link": "https://ext.2024-10-24.zip",
+        "thumbnail": "images/ext.webp"
     },
    
     {
