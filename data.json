@@ -41,12 +41,13 @@
         "link": "https://blog.2024-10-24.zip",
         "thumbnail": "images/blog.webp"
     },
-     {
-        "title": "日历存档",
-        "type": "日历",
-        "link": "https://gala.2024-10-24.zip",
-        "thumbnail": "images/gala.webp"
+       {
+        "title": "Glossa",
+        "type": "语言翻译",
+        "link": "https://glossa.2024-10-24.zip",
+        "thumbnail": "images/glossa.webp"
     },
+   
     {
         "title": "Photopea",
         "type": "图像编辑",
@@ -172,6 +173,12 @@
         "type": " 地图",
         "link": "https://map.2024-10-24.zip",
         "thumbnail": "images/map.webp"
+    },
+       {
+        "title": "日历存档",
+        "type": "日历",
+        "link": "https://gala.2024-10-24.zip",
+        "thumbnail": "images/gala.webp"
     },
      {
         "title": "Linux WASM",
