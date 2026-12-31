@@ -4,19 +4,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Blessing</title>
+<title>blessing</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#181818;color:#eee;font-family:Roboto,"Droid Sans",Arial,sans-serif}
 header{height:48px;background:#252525;border-bottom:2px solid #8bc34a;padding:13px;font-size:18px;font-weight:bold}
-main{padding:20px;min-height:calc(100vh - 48px);display:flex;align-items:center;justify-content:center}
+main{min-height:calc(100vh - 48px);padding:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px}
 #msg{width:100%;max-width:600px;min-height:100px;text-align:center;white-space:pre-wrap;overflow-wrap:anywhere;font-size:22px;line-height:1.9;outline:none;cursor:text}
 #msg:empty:before{content:"点击输入祝福语";color:#777}
+button{background:linear-gradient(#8bc34a,#558b2f);border:1px solid #456f27;color:white;padding:10px 24px;font-size:14px;font-weight:bold;text-shadow:0 1px 2px #333;cursor:pointer}
+button:active{background:#426d24}
 </style>
 </head>
 <body>
 <header>✉ Blessing</header>
-<main><div id="msg"></div></main>
+<main>
+<div id="msg"></div>
+<button id="copy">复制网址</button>
+</main>
 <script>
 const el=document.getElementById("msg");
 const encode=s=>btoa(unescape(encodeURIComponent(s))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
@@ -46,6 +51,29 @@ el.addEventListener("input",update);
 el.addEventListener("blur",()=>{
     el.contentEditable="false";
     update();
+});
+
+document.getElementById("copy").addEventListener("click",async()=>{
+    update();
+    clearTimeout(timer);
+    const u=new URL(location.href);
+    if(el.textContent)u.searchParams.set("m",encode(el.textContent));
+    else u.searchParams.delete("m");
+    history.replaceState(null,"",u.pathname+u.search+u.hash);
+    try{
+        await navigator.clipboard.writeText(location.href);
+        document.getElementById("copy").textContent="已复制";
+        setTimeout(()=>document.getElementById("copy").textContent="复制网址",1500);
+    }catch(e){
+        const t=document.createElement("textarea");
+        t.value=location.href;
+        document.body.appendChild(t);
+        t.select();
+        document.execCommand("copy");
+        t.remove();
+        document.getElementById("copy").textContent="已复制";
+        setTimeout(()=>document.getElementById("copy").textContent="复制网址",1500);
+    }
 });
 </script>
 </body>
